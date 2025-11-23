@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Omotenashi Talk",
+  "description": "A professional language learning tool for hotel managers to master Japanese and English hospitality (Omotenashi) skills with Chinese support.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
